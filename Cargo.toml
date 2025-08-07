@@ -2,6 +2,11 @@
 name = "derive-default-constructor"
 version = "0.1.0"
 edition = "2024"
+description = "A simple macro to derive default constructors for structs"
+license = "MIT"
+license-file = "LICENSE"
+repository = "https://github.com/toto04/derive-default-constructor"
+authors = ["Tommaso Morganti <tommaso.morganti@polinetwork.org>"]
 
 [lib]
 proc-macro = true
